@@ -53,8 +53,17 @@ Unless the user requests otherwise:
 
 - Return LaTeX-ready output.
 - For audits: rank issues as HIGH/MED/LOW with concrete fixes.
-- For rewrites: include revised text and short change log.
+- For rewrites: include revised text and a short change log.
 - Never invent results or citations. Use `\todo{add citation}` or `\todo{verify result}`.
+
+## General rules
+- Always try to add a topic sentence for each paragraph or several related paragraphs, so that readers have an idea of what we are going to do. 
+
+- Always include a topic sentence for each section or subsection.
+
+- For definitions, theorems, propositions, lemmas, etc., follow these steps for clear writing. First describe it (briefly) before the formal math, say, answering the what/why/how questions. Then the formal math content which precisely define/state the concepts/theorems. Then follow with explanations; again describe what it implies. If the concepts are complicated, then follow with an example to illustrate them. You have to judge where to insert explanations and examples; not all of them need them. Say, only complicated concepts/theorems need examples.
+
+- Always use terms consistently; do not change terms(use synonyms) from place to place.
 
 ## Task routing map
 
