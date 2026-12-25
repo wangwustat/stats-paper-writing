@@ -76,11 +76,15 @@ Open only the reference files needed for the task.
 - Introduction: `references/20-introduction.md`
 - Introduction further reading: `references/26-introduction-reading.md`
 - Data: `references/21-data.md`
+- Data further reading: `references/28-data-reading.md`
 - Methods: `references/22-methods.md`
 - Methods further reading: `references/27-methods-reading.md`
 - Simulation (ADEMP): `references/23-simulation.md`
+- Simulation further reading: `references/29-simulation-reading.md`
 - Application/Results: `references/24-application.md`
+- Application further reading: `references/33-application-reading.md`
 - Discussion: `references/25-discussion.md`
+- Discussion further reading: `references/34-discussion-reading.md`
 - Other sections: `references/30-other-sections.md`
 - General style/storyline: `references/31-general-style.md`
 - English pitfalls: `references/32-english.md`
