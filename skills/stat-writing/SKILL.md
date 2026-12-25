@@ -77,6 +77,7 @@ Open only the reference files needed for the task.
 - Introduction further reading: `references/26-introduction-reading.md`
 - Data: `references/21-data.md`
 - Methods: `references/22-methods.md`
+- Methods further reading: `references/27-methods-reading.md`
 - Simulation (ADEMP): `references/23-simulation.md`
 - Application/Results: `references/24-application.md`
 - Discussion: `references/25-discussion.md`
