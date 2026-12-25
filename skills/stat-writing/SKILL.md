@@ -74,6 +74,7 @@ Open only the reference files needed for the task.
 - Keywords: `references/12-keywords.md`
 - Outline to section drafting: `references/60-outline-to-section.md`
 - Introduction: `references/20-introduction.md`
+- Introduction further reading: `references/26-introduction-reading.md`
 - Data: `references/21-data.md`
 - Methods: `references/22-methods.md`
 - Simulation (ADEMP): `references/23-simulation.md`
