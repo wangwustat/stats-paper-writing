@@ -86,8 +86,8 @@ Open only the reference files needed for the task.
 - Discussion: `references/25-discussion.md`
 - Discussion further reading: `references/34-discussion-reading.md`
 - Other sections: `references/30-other-sections.md`
-- General style/storyline: `references/31-general-style.md`
-- English pitfalls: `references/32-english.md`
+- Prose and style: `references/35-prose.md`
+- Prose further reading: `references/36-prose-reading.md`
 - BibTeX/natbib: `references/40-bibtex-natbib.md`
 - Labels/cross-references: `references/41-cross-referencing.md`
 - Reviewer report: `references/50-review-report.md`
@@ -129,7 +129,7 @@ These checks are heuristic and do not compile LaTeX.
 ### Workflow B - Manuscript audit
 
 1. Run `check_tex.py` (and `check_bib.py` if `.bib` exists).
-2. Use `references/31-general-style.md`, `references/40-bibtex-natbib.md`, and section-specific references.
+2. Use `references/35-prose.md`, `references/40-bibtex-natbib.md`, and section-specific references.
 3. Return top issues ranked by severity and concrete LaTeX edits.
 4. For JDS profile, explicitly call out line numbers, vector graphics, cleaned BibTeX, and reproducibility supplement readiness.
 
