@@ -68,8 +68,49 @@ than from technique alone. An Introduction that opens with the estimator and wor
 backwards to a motivation reads as a solution looking for a problem. Open with the
 problem, state the estimand, then the method.
 
-### Statistics: theory and methods papers
+### Four tests to apply before changing anything
 
+**The first-sentence test.** Read only the first sentence of each paragraph. Does the
+argument survive? When it does not, the topic sentences state topics rather than
+conclusions. The direction of the fix is to rewrite each first sentence as the
+paragraph's conclusion.
+
+**The gap test.** Point to the sentence that states what existing work cannot do. When
+no such sentence exists, decide which of two things is true. If the gap is real but
+was never written, the fix is to write it as a declarative statement. If the paper's
+claim has no gap behind it, that is a content note for the author, not a wording fix.
+
+**The novelty test.** State in one sentence what is new here, relative to the closest
+prior work. When the closest prior work carries no limitation sentence, the
+contribution reads as incremental. The direction of the fix is to write that
+limitation with its technical reason, not to strengthen the contribution claim.
+
+**The stranger test.** Can a reader outside the subfield follow the first paragraph? A
+first paragraph built on acronyms and field jargon fails, and the fix is to start two
+or three levels narrower and move the jargon down.
+
+### Why the order matters
+
+The structure listed above is not arbitrary. Each step is only intelligible once the
+previous one is fixed, because a reader cannot judge a gap without the problem, and
+cannot judge a contribution without the gap. When the order is broken, the fix is to
+move material, not to add transitions.
+
+### Judging each element
+
+| Element | Good looks like | Failure signal | Direction of the fix |
+|---|---|---|---|
+| Context and importance | broad to narrow, ending at the paper's own problem | opens on the field rather than the problem; acronyms in the first paragraph | start two or three levels down; delete sentences that would fit any paper in the field |
+| Problem statement | the hard part named, with why it is hard | “this is an important problem” with no difficulty | name the difficulty, not the importance |
+| Related work | grouped by approach or assumption, each group with a limitation | a list of papers; a claim whose scope is ambiguous | group by theme, give each group a limitation sentence, scope each claim to one method |
+| Gap | a declarative statement of what existing work cannot do, with the technical reason | a rhetorical question; a novelty claim (“no one has studied X”) | rewrite as a limitation of existing work and state its consequence |
+| Contributions | three to six verb-led sentences in an embedded paragraph, each tied to evidence | vague claims (“we improve performance”); an itemized list in a statistics journal | name what it is relative to and how; convert the list into a paragraph |
+| Thesis | the paper's one-sentence claim appears here | the thesis appears only in the Discussion | move it forward, together with the result that depends on it |
+| Roadmap | one sentence per section, saying what it establishes | “Section 3 studies X” | name the result each section settles |
+
+### Field-specific expectations
+
+**Statistics, theory and methods papers.**
 - Open with the **statistical problem**, not the estimator.
 - State the **regime**: what is observed, what is assumed about the design, and what
   is known about the parameter.
@@ -82,8 +123,7 @@ problem, state the estimand, then the method.
 - Keep it short. Theory journals expect one to three paragraphs; a methods journal
   accepts more.
 
-### Statistics and biostatistics: applied papers
-
+**Statistics and biostatistics, applied papers.**
 - Open with the **scientific question and the study design**. Rubin (2008) defines
   design as everything done before seeing outcome data, including the specification
   of the primary analysis plan, so the design and the plan belong in the
@@ -98,8 +138,7 @@ problem, state the estimand, then the method.
 - Use the vocabulary of the relevant **reporting standard**, so that the design is
   recognisable to a reader of that literature.
 
-### Econometrics
-
+**Econometrics.**
 - Open with the **economic question and a puzzle**, not with the technique.
 - State the **research question in one sentence**, early enough that a reader can
   find it.
@@ -132,17 +171,33 @@ problem, state the estimand, then the method.
 | Literature discussion | grouped by theme, mid-Introduction | grouped by theme | mostly late |
 | Roadmap | required | required | required |
 
-### Self-check for a statistics Introduction
+### What an Introduction must not do
 
-1. Can a reader outside the subfield follow the first paragraph?
-2. Is the estimand stated in words that do not depend on the model?
-3. Is the question type identifiable, and does the verb match it?
-4. Is the design or the identification strategy named before the estimator?
-5. Does the closest prior method get a limitation sentence with a technical reason?
-6. Is the main result stated as a claim with its conditions, or as an effect with its
+- **Survey.** Group and contrast; do not list.
+- **Ask the reader to supply the claim.** A rhetorical question is not a gap
+  statement.
+- **Claim novelty.** “No one has studied X” invites one counterexample; a limitation
+  of existing work does not.
+- **Advertise.** “Our method is powerful and general” is not a contribution.
+- **Withhold the finding.** An Introduction that hides the main result makes the
+  reader work for it.
+- **Repeat the abstract.** The Introduction sets up the argument; it is not a second
+  abstract.
+- **Carry mechanism.** The intuition and the claim belong here; the recursion and the
+  iteration belong in Methods.
+
+### Self-check for an Introduction
+
+1. Do the first sentences alone carry the argument?
+2. Can a reader outside the subfield follow the first paragraph?
+3. Is the estimand stated in words that do not depend on the model?
+4. Is the question type identifiable, and does the verb match it?
+5. Is the design or the identification strategy named before the estimator?
+6. Does the closest prior method get a limitation sentence with a technical reason?
+7. Is the main result stated as a claim with its conditions, or as an effect with its
    uncertainty?
-7. Does the gap describe a limitation of existing work rather than a claim of novelty?
-8. Does the roadmap say what each section establishes rather than what it contains?
+8. Does the gap describe a limitation of existing work rather than a claim of novelty?
+9. Does the roadmap say what each section establishes rather than what it contains?
 
 ### Further reading
 
